@@ -19,6 +19,11 @@ Pick the `on-light` or `on-dark` variant to match your background, or the
 `black` and `white` variants for single-color use. Prefer SVG, and leave clear
 space around the logo, as the files have no padding.
 
+For profile pictures, such as on GitHub, use
+[`avatar/rugix-avatar.png`](avatar/rugix-avatar.png). It shows the mark on a
+dark background, with enough space around it for services that crop profile
+pictures to a circle.
+
 ## Questions
 
 For permission requests or questions about using the Rugix name or logo,

@@ -5,11 +5,12 @@ PNG files, plus favicons. Use these files whenever you refer to Rugix, for
 example in articles, talks, documentation, or to show that your product works
 with Rugix.
 
-The Rugix name and logo are trademarks of Silitics GmbH. The
+The logo is artwork of Silitics GmbH, with all rights reserved, and Rugix is a
+registered trademark of Silitics GmbH in the European Union. The
 [Rugix Trademark Policy](https://rugix.org/legal/trademark-policy) describes
-how you may use them, and [LICENSE.md](LICENSE.md) states the terms for these
-files. In short, use the files unmodified and make sure your own name or brand
-is more prominent.
+how you may use the name and the logo, and [LICENSE.md](LICENSE.md) states the
+terms for these files. In short, use the files unmodified and make sure your
+own name or brand is more prominent.
 
 ## Choosing a File
 
